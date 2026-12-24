@@ -12,6 +12,10 @@
       --muted: #5c5470;
       --accent: #7e57c2;
       --border: #e2dcf0;
+      --chip-bg: #efeaf8;
+      --row-hover: #faf8fe;
+      --merge-bg: #eef4ff;
+      --merge-text: #2b59c3;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -21,6 +25,10 @@
         --muted: #a79ec0;
         --accent: #b39ddb;
         --border: #2e2940;
+        --chip-bg: #272238;
+        --row-hover: #231f33;
+        --merge-bg: #1f2b47;
+        --merge-text: #9ec0ff;
       }
     }
     * { box-sizing: border-box; }
@@ -32,7 +40,7 @@
       padding: 24px;
     }
     .wrap {
-      max-width: 1020px;
+      max-width: 1180px;
       margin: 0 auto;
     }
     header {
@@ -41,15 +49,34 @@
       gap: 14px;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     h1 {
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       margin: 0 0 4px;
     }
     .meta {
       color: var(--muted);
       font-size: 0.9rem;
+    }
+    .guide {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .guide strong { color: var(--text); }
+    .guide code, .hash {
+      background: var(--chip-bg);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
     }
     .controls {
       display: flex;
@@ -58,37 +85,95 @@
       align-items: center;
       margin-bottom: 14px;
     }
-    input, select, button, a.btn {
+    input, select, button {
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--text);
       padding: 8px 12px;
       border-radius: 8px;
       font-size: 0.875rem;
-      text-decoration: none;
     }
     input {
-      flex: 1 1 240px;
+      flex: 1 1 260px;
       min-width: 180px;
     }
-    button, a.btn {
-      cursor: pointer;
-    }
-    button:hover, a.btn:hover, input:focus, select:focus {
+    button { cursor: pointer; }
+    button:hover, input:focus, select:focus {
       outline: none;
       border-color: var(--accent);
     }
-    pre {
+    .table-wrap {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 18px;
       overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+    th, td {
+      padding: 11px 13px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: var(--card);
+      font-weight: 600;
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      z-index: 1;
+    }
+    tbody tr:hover { background: var(--row-hover); }
+    tbody tr:last-child td { border-bottom: none; }
+    .nowrap { white-space: nowrap; }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--chip-bg);
+      color: var(--text);
+    }
+    .badge.merge {
+      background: var(--merge-bg);
+      color: var(--merge-text);
+    }
+    .alias-sub {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    details summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-size: 0.8rem;
+      user-select: none;
+    }
+    details pre {
+      margin: 8px 0 0;
+      padding: 10px;
+      border-radius: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.84rem;
-      line-height: 1.5;
-      white-space: pre;
-      margin: 0;
+      font-size: 0.76rem;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 28px;
     }
   </style>
 </head>
@@ -100,19 +185,46 @@
         <div class="meta" id="summaryMeta">Dec 11 – Dec 24, 2026 • Appendix Log</div>
       </div>
       <div class="controls" style="margin:0;">
-        <button id="copyBtn" type="button">Copy Log</button>
+        <button id="copyBtn" type="button">Copy Filtered Log</button>
         <button id="downloadBtn" type="button">Download .txt</button>
       </div>
     </header>
 
+    <div class="guide">
+      <strong>Contributor Guide:</strong>
+      Melkha (<code>mol-sar</code>) &bull;
+      Farahin / Sharifah Nur Farahin (<code>farahin84</code>) &bull;
+      Siti Nuraipah (<code>cteunoia-67</code>) &bull;
+      Hanis Syazani (<code>rosyazani</code>) &bull;
+      Mayar (<code>mayarhelmi16</code>)
+    </div>
+
     <div class="controls">
-      <input id="searchInput" type="search" placeholder="Filter by hash, file, or commit message..." />
+      <input id="searchInput" type="search" placeholder="Filter by hash, file, commit message, or member name..." />
       <select id="authorFilter">
         <option value="">All authors</option>
       </select>
+      <select id="typeFilter">
+        <option value="">All types</option>
+        <option value="commit">Commits only</option>
+        <option value="merge">Merges only</option>
+      </select>
     </div>
 
-    <pre id="logOutput"></pre>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Commit</th>
+            <th>Date</th>
+            <th>Author</th>
+            <th>Type</th>
+            <th>Message &amp; Files</th>
+          </tr>
+        </thead>
+        <tbody id="commitRows"></tbody>
+      </table>
+    </div>
   </div>
 
   <script id="rawGitLog" type="text/plain">
@@ -966,7 +1078,7 @@ Date:   2026-12-11 01:04:45 +0800
  .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
  app/src/main/res/values/colors.xml                 |  10 +
  app/src/main/res/values/strings.xml                |   3 +
- app/src/main/res/values/themes.xml                 |   5 +
+ app/src/main/res/values/themes.xml                   |   5 +
  app/src/main/res/xml/backup_rules.xml              |  13 ++
  app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
  .../test/java/com/example/jaga/ExampleUnitTest.kt  |  17 ++
@@ -992,45 +1104,163 @@ Date:   2026-12-11 00:13:47 +0800
   </script>
 
   <script>
+    const AUTHOR_ALIASES = {
+      "Melkha": ["melkha", "mol-sar"],
+      "Farahin / Sharifah Nur Farahin": ["farahin", "sharifah nur farahin", "farahin84"],
+      "Siti Nuraipah": ["cteunoia-67", "siti nuraipah"],
+      "Hanis Syazani": ["hanis syazani", "rosyazani"],
+      "Mayar": ["mayarhelmi16", "mayar"]
+    };
+
+    function getCanonicalAuthor(rawName) {
+      const lower = rawName.trim().toLowerCase();
+      for (const [canonical, aliases] of Object.entries(AUTHOR_ALIASES)) {
+        if (aliases.some((alias) => lower === alias || lower.includes(alias))) {
+          return canonical;
+        }
+      }
+      return rawName.trim();
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
     const rawText = document.getElementById("rawGitLog").textContent.trim();
     const blocks = rawText.split(/\n(?=commit [0-9a-f]{40}\b)/);
 
+    const parsed = blocks.map((block) => {
+      const hashMatch = block.match(/^commit ([0-9a-f]{40})/m);
+      const fullHash = hashMatch ? hashMatch[1] : "";
+      const shortHash = fullHash.slice(0, 8);
+      const isMerge = /^Merge:\s+/m.test(block);
+
+      const authorMatch = block.match(/^Author:\s+([^<\n]+)/m);
+      const rawAuthor = authorMatch ? authorMatch[1].trim() : "Unknown";
+      const canonicalAuthor = getCanonicalAuthor(rawAuthor);
+
+      const dateMatch = block.match(/^Date:\s+(.+)/m);
+      const dateStr = dateMatch ? dateMatch[1].replace(/\s*\+0800$/, "").trim() : "";
+
+      const lines = block.split("\n");
+      const bodyStart = lines.findIndex((l) => l.trim() === "");
+      const bodyLines = bodyStart >= 0 ? lines.slice(bodyStart + 1) : [];
+
+      const msgLines = [];
+      const fileLines = [];
+      let inFiles = false;
+
+      for (const line of bodyLines) {
+        if (/^\s+\S.*\|\s*(\d+|Bin)/.test(line) || /^\s+\d+\s+files? changed/.test(line)) {
+          inFiles = true;
+        }
+        if (inFiles) {
+          fileLines.push(line.trim());
+        } else if (line.trim() !== "") {
+          msgLines.push(line.trim());
+        }
+      }
+
+      const message = msgLines.join(" — ") || "(no message)";
+      const summaryLine = fileLines.find((l) => /^\d+\s+files? changed/.test(l)) || "";
+
+      return {
+        block,
+        fullHash,
+        shortHash,
+        isMerge,
+        rawAuthor,
+        canonicalAuthor,
+        dateStr,
+        message,
+        fileLines,
+        summaryLine
+      };
+    });
+
     const authorSelect = document.getElementById("authorFilter");
+    const typeSelect = document.getElementById("typeFilter");
     const searchInput = document.getElementById("searchInput");
-    const logOutput = document.getElementById("logOutput");
+    const tbody = document.getElementById("commitRows");
     const summaryMeta = document.getElementById("summaryMeta");
 
-    const authors = new Set();
-    blocks.forEach((b) => {
-      const m = b.match(/^Author:\s+([^<\n]+)/m);
-      if (m) authors.add(m[1].trim());
-    });
-    [...authors].sort().forEach((name) => {
+    const canonicalAuthors = [...new Set(parsed.map((c) => c.canonicalAuthor))].sort();
+    canonicalAuthors.forEach((name) => {
       const opt = document.createElement("option");
-      opt.value = name.toLowerCase();
+      opt.value = name;
       opt.textContent = name;
       authorSelect.appendChild(opt);
     });
 
-    function render() {
+    function getFiltered() {
       const q = searchInput.value.trim().toLowerCase();
       const author = authorSelect.value;
-      const filtered = blocks.filter((b) => {
-        const lower = b.toLowerCase();
-        const matchesAuthor = !author || lower.includes("author: " + author);
-        const matchesQuery = !q || lower.includes(q);
-        return matchesAuthor && matchesQuery;
+      const type = typeSelect.value;
+
+      return parsed.filter((c) => {
+        if (author && c.canonicalAuthor !== author) return false;
+        if (type === "merge" && !c.isMerge) return false;
+        if (type === "commit" && c.isMerge) return false;
+        if (!q) return true;
+        return (
+          c.fullHash.toLowerCase().includes(q) ||
+          c.rawAuthor.toLowerCase().includes(q) ||
+          c.canonicalAuthor.toLowerCase().includes(q) ||
+          c.dateStr.toLowerCase().includes(q) ||
+          c.message.toLowerCase().includes(q) ||
+          c.fileLines.some((f) => f.toLowerCase().includes(q))
+        );
       });
-      logOutput.textContent = filtered.join("\n\n");
-      summaryMeta.textContent = `Showing ${filtered.length} of ${blocks.length} commits • Dec 11 – Dec 24, 2026`;
+    }
+
+    function render() {
+      const rows = getFiltered();
+      summaryMeta.textContent = `Showing ${rows.length} of ${parsed.length} commits • Dec 11 – Dec 24, 2026`;
+
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="5" class="empty">No matching commits found.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.map((c) => {
+        const badge = c.isMerge
+          ? `<span class="badge merge">Merge</span>`
+          : `<span class="badge">Commit</span>`;
+        const showAlias = c.rawAuthor.toLowerCase() !== c.canonicalAuthor.toLowerCase();
+        const detailsHtml = c.fileLines.length
+          ? `<details><summary>${escapeHtml(c.summaryLine || `${c.fileLines.length} entries`)}</summary><pre>${escapeHtml(c.fileLines.join("\n"))}</pre></details>`
+          : "";
+
+        return `
+          <tr>
+            <td class="nowrap"><span class="hash" title="${escapeHtml(c.fullHash)}">${escapeHtml(c.shortHash)}</span></td>
+            <td class="nowrap">${escapeHtml(c.dateStr)}</td>
+            <td>
+              <strong>${escapeHtml(c.canonicalAuthor)}</strong>
+              ${showAlias ? `<span class="alias-sub">${escapeHtml(c.rawAuthor)}</span>` : ""}
+            </td>
+            <td class="nowrap">${badge}</td>
+            <td>
+              <div>${escapeHtml(c.message)}</div>
+              ${detailsHtml}
+            </td>
+          </tr>
+        `;
+      }).join("");
     }
 
     searchInput.addEventListener("input", render);
     authorSelect.addEventListener("change", render);
+    typeSelect.addEventListener("change", render);
 
     document.getElementById("copyBtn").addEventListener("click", async () => {
+      const text = getFiltered().map((c) => c.block.trim()).join("\n\n");
       try {
-        await navigator.clipboard.writeText(logOutput.textContent);
+        await navigator.clipboard.writeText(text);
         const btn = document.getElementById("copyBtn");
         const prev = btn.textContent;
         btn.textContent = "Copied";
