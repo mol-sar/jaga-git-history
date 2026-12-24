@@ -196,4 +196,864 @@ Date:   2026-12-24 02:18:33 +0800
  .../java/com/example/EducatorDashboardActivity.kt  | 59 +++++++++++++++-------
  .../main/java/com/example/jaga/BullyingReport.kt   |  9 ++--
  .../main/java/com/example/jaga/ReportManagement.kt | 35 +++++++------
- 3 files changed, 64 insertions(+), 39
+ 3 files changed, 64 insertions(+), 39 deletions(-)
+
+commit 0d894d15cf834ab26dd5b29476e7f609bf4cfc9e
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 02:00:14 +0800
+
+    Add dialog_add_announcement.xml layout file
+
+ app/src/main/res/layout/dialog_add_announcement.xml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit bdbd81a57ebd4ea87394685653ce18852dd2df22
+Merge: 12644d7 d296068
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 01:59:23 +0800
+
+    Merge branch 'main' of https://github.com/farahin84/JAGA
+
+commit 32dcd5bebb0a6e2fe3e0474c7a4ecc8256484485
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 01:53:12 +0800
+
+    Cleaner UI
+
+ .../main/res/layout/dialog_add_announcement.xml    | 94 +++++++++++++++++-----
+ 1 file changed, 75 insertions(+), 19 deletions(-)
+
+commit 12644d7864bdf22a3bd7e79bd23fb9fc42ab1872
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 01:51:12 +0800
+
+    Cleaner UI
+
+ .../main/res/layout/dialog_add_announcement.xml    | 94 +++++++++++++++++-----
+ 1 file changed, 75 insertions(+), 19 deletions(-)
+
+commit d296068dfbf1ba4ea62353d188ce1ea2a5b9d0a4
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 01:50:55 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/ui/theme/Color.kt |   2 +-
+ app/src/main/res/layout/activity_register.xml        |   9 +++++++--
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml   |   6 +++---
+ .../main/res/mipmap-anydpi-v26/ic_launcher_round.xml |   6 +++---
+ app/src/main/res/mipmap-anydpi/ic_launcher.xml       |   6 ------
+ app/src/main/res/mipmap-anydpi/ic_launcher_round.xml |   6 ------
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp        | Bin 1404 -> 3918 bytes
+ app/src/main/res/mipmap-hdpi/ic_launcher_round.webp  | Bin 2898 -> 5512 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp        | Bin 982 -> 2080 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher_round.webp  | Bin 1772 -> 2940 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp       | Bin 1900 -> 6350 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp | Bin 3918 -> 9284 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp      | Bin 2884 -> 13836 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp    | Bin 5914 -> 18974 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp     | Bin 3844 -> 24170 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp   | Bin 7778 -> 32010 bytes
+ app/src/main/res/values/themes.xml                   |   3 +--
+ 17 files changed, 15 insertions(+), 23 deletions(-)
+
+commit 91c0b973e1a3a66895165c5258c3cdd0e12f77bf
+Merge: 5d20357 c1c065d
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 01:41:19 +0800
+
+    Merge branch 'member-2' of https://github.com/farahin84/JAGA into member-2
+
+commit 5d20357346eb35a0d54ca20ac5a1126cc08c6469
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 01:40:48 +0800
+
+    Update Educator Functionality
+
+ .idea/compiler.xml                                 |  2 +-
+ .idea/misc.xml                                     |  2 +-
+ .../java/com/example/EducatorDashboardActivity.kt  | 19 ++++++-----
+ .../main/java/com/example/jaga/BullyingReport.kt   |  3 +-
+ .../main/java/com/example/jaga/ReportManagement.kt | 37 ++++++++++++----------
+ 5 files changed, 35 insertions(+), 28 deletions(-)
+
+commit 64448350a634bc7aed86b5bb0b4545f1770d7949
+Merge: 94d7265 b1794dd
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 01:12:58 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit 94d726593978247018d3699bc1e8896009b33583
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 01:11:39 +0800
+
+    add dashboard
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 40 ++++++++++++++++++++++
+ app/src/main/java/com/example/jaga/AwarenessUi.kt  |  1 +
+ .../res/layout/activity_educator_dashboard.xml     | 12 +++++++
+ 3 files changed, 53 insertions(+)
+
+commit b1794ddb8ffc297797c5b6ec149fc4191c88f4af
+Merge: 4658073 4d80df2
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-24 00:47:33 +0800
+
+    Merge branch 'main' of https://github.com/farahin84/JAGA
+
+commit 465807372ef4856be992d26dfbf4e299fdfaea63
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-24 00:46:43 +0800
+
+    Fix the code
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 12 +++++-------
+ 1 file changed, 5 insertions(+), 7 deletions(-)
+
+commit 4d80df2c2c6f916a8f667cca94284ebd44a0e78c
+Merge: c024968 b05ee94
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 00:43:14 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit c024968410217a550b26316d8d915be9001b2d7d
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 00:42:55 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 103 ++++++++++-----------
+ 1 file changed, 50 insertions(+), 53 deletions(-)
+
+commit b05ee948f368fc5b3fd66dfc0faa42acb0496380
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-24 00:27:45 +0800
+
+    Fix error
+
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 94 ++++++++++++++++++++--
+ 1 file changed, 86 insertions(+), 8 deletions(-)
+
+commit 8891abc7823feb3ff1477f3314665520cec9253c
+Merge: f4be239 5201d74
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 00:05:51 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit 5201d74b14368aef77fd2ce6fc1d53a23ed33ec8
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 22:42:44 +0800
+
+    Fix error
+
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 177 ++++++++++++++++-----
+ 1 file changed, 134 insertions(+), 43 deletions(-)
+
+commit 2d93e992d4312b804926b76df376c339f4cd2551
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 22:18:11 +0800
+
+    Fix Back button at screen
+
+ .../java/com/example/EducatorDashboardActivity.kt  |  8 +++--
+ .../main/java/com/example/jaga/BullyingReport.kt   |  5 +--
+ .../com/example/jaga/BullyingReportRepository.kt   | 37 +++++++++++++++-------
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 11 +++++--
+ .../java/com/example/jaga/TrackReportActivity.kt   | 14 +++++++-
+ 5 files changed, 56 insertions(+), 19 deletions(-)
+
+commit 39fb9519c2b0bb98174b9bae1726953d8d1bf2c5
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 20:53:35 +0800
+
+    Fix Back button at screen
+
+ .idea/misc.xml                                     |  7 ++++++
+ .../java/com/example/jaga/SupportCentreActivity.kt | 29 ++++++++++++++++------
+ app/src/main/java/com/example/jaga/UserActivity.kt | 26 ++++++++++++++++---
+ app/src/main/res/layout/activity_user.xml          | 12 +++++++++
+ 4 files changed, 63 insertions(+), 11 deletions(-)
+
+commit 8ea956c389dbeccade2c851dc7a4f55174c3b571
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 20:29:50 +0800
+
+    Fix Back button at Report Screen
+
+ .../com/example/jaga/ReportSubmissionScreen.kt     |  5 +-
+ .../java/com/example/jaga/TrackReportActivity.kt   | 85 +++++++++++++++++++---
+ 2 files changed, 75 insertions(+), 15 deletions(-)
+
+commit 8e6e8014dfc901a5a87c155000d74bead39ef121
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 20:19:05 +0800
+
+    Fix Back button at Report Screen
+
+ app/src/main/java/com/example/jaga/ReportSubmissionScreen.kt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 318bcf261a0bdc6842b7d8977b5b7f2fe66d3345
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 20:16:16 +0800
+
+    Fix Back button at Report Screen
+
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 28 +++++++++++++++++++---
+ 1 file changed, 25 insertions(+), 3 deletions(-)
+
+commit f4be239cbcffa613aea20f64659a645e3edc574c
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-23 19:49:33 +0800
+
+    add dashboard
+
+ app/build.gradle.kts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 286997f71eaa55d7df57294ebd092b3cdc287e8e
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-23 19:48:14 +0800
+
+    add dashboard
+
+ .kotlin/errors/errors-1797425252577.log | 117 ++++++++++++++++++++++++++++++++
+ .kotlin/errors/errors-1798010053618.log |  80 ++++++++++++++++++++++
+ app/build.gradle.kts                    |   2 +-
+ 3 files changed, 198 insertions(+), 1 deletion(-)
+
+commit be05f8f0d41f3fab839d66289927e77e9b7f639b
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 18:55:46 +0800
+
+    Fix error
+
+ .../com/example/jaga/BullyingReportRepository.kt   |  3 +
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 79 +++++++++++++++++++++-
+ 2 files changed, 79 insertions(+), 3 deletions(-)
+
+commit 7f16bd8ac56d79c2dc88bb08147abceeec3d5813
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 18:14:09 +0800
+
+    Fix error
+
+ app/src/main/java/com/example/jaga/BullyingReportRepository.kt | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit 239b346f0cce6222de453d8ec71ef403c99f0b8a
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 18:01:31 +0800
+
+    Fix the interface
+
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 434 ++++++++++++++-------
+ 1 file changed, 286 insertions(+), 148 deletions(-)
+
+commit 7d348270b2bc014eb5bdcbe45e69de2993540684
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 17:42:11 +0800
+
+    Fix the Track Report
+
+ app/src/main/java/com/example/jaga/BullyingReportRepository.kt | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit 56541692485f9837773304934db88cb7cb7db66e
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 15:40:41 +0800
+
+    Fix error
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 16 +++++++---------
+ 1 file changed, 7 insertions(+), 9 deletions(-)
+
+commit a572a9ce35b211212310d385d90b560ac9828968
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 15:38:09 +0800
+
+    Fix error
+
+ app/src/main/java/com/example/jaga/BullyingReport.kt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1c28d21379e1d7a18d3b29a9e6209191b03f48d4
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 15:37:36 +0800
+
+    Fix error
+
+ app/src/main/java/com/example/jaga/TrackReportActivity.kt | 3 ---
+ 1 file changed, 3 deletions(-)
+
+commit 1069290e2e99f555a9f91909dd5259aa8a81475f
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 15:36:37 +0800
+
+    Fix error
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 63a596b48926ce8209efd35156eabbfd78b6981e
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-23 15:34:58 +0800
+
+    Add feature for student to see their report
+
+ app/src/main/AndroidManifest.xml                   |   4 +
+ .../main/java/com/example/jaga/BullyingReport.kt   |   5 +-
+ app/src/main/java/com/example/jaga/MainActivity.kt |  18 +-
+ .../java/com/example/jaga/TrackReportActivity.kt   | 280 +++++++++++++++++++++
+ 4 files changed, 303 insertions(+), 4 deletions(-)
+
+commit a61270afe26380f1d0b3850ce742493b38ca5f37
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-23 14:55:46 +0800
+
+    add dashboard
+
+ .../java/com/example/EducatorDashboardActivity.kt  |  33 ++++---
+ app/src/main/java/com/example/jaga/MainActivity.kt | 100 ++++++++++++++++++++-
+ app/src/main/res/layout/dialog_report_actions.xml  |  57 ++++++++++++
+ 3 files changed, 176 insertions(+), 14 deletions(-)
+
+commit d8b6e05f5722106a47117c9ea944c1a3470912e9
+Merge: 998fd2d 6ee28e5
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-23 13:48:47 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit 998fd2d4cc2b671dec9bf9378e58b4a9b6588e7d
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-23 13:48:09 +0800
+
+    add dashboard
+
+ .../main/java/com/example/jaga/SupportCentreActivity.kt | 17 +++++++++++++++--
+ 1 file changed, 15 insertions(+), 2 deletions(-)
+
+commit 6ee28e52340dd3cc5ff73535ad95fad4ee3ccd37
+Merge: 036e756 799ada8
+Author: cteunoia-67 <kwonahreu@gmail.com>
+Date:   2026-12-17 14:45:17 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit 036e756dd7c6aa7c5b2c5e5b38eca4de99e0e735
+Author: cteunoia-67 <kwonahreu@gmail.com>
+Date:   2026-12-17 14:42:45 +0800
+
+    Finishing member 3 (article) part - added pictures
+
+ app/src/main/java/com/example/jaga/AwarenessArticle.kt |   8 ++++----
+ .../java/com/example/jaga/AwarenessRepository.java     |   8 ++++----
+ app/src/main/res/drawable/cyber.png                    | Bin 0 -> 55244 bytes
+ app/src/main/res/drawable/physical.png                 | Bin 0 -> 293797 bytes
+ app/src/main/res/drawable/social.png                   | Bin 0 -> 594172 bytes
+ app/src/main/res/drawable/verbal.png                   | Bin 0 -> 365966 bytes
+ 6 files changed, 8 insertions(+), 8 deletions(-)
+
+commit 38e34f1e442832f43c513aaf9bb58b2ae4d23c9a
+Author: cteunoia-67 <kwonahreu@gmail.com>
+Date:   2026-12-17 14:24:28 +0800
+
+    Finishing member 3 (article) part
+
+ .../java/com/example/jaga/AwarenessRepository.java | 33 +++++++++++-----------
+ 1 file changed, 17 insertions(+), 16 deletions(-)
+
+commit 799ada86908c43a60e92eb809edead7d57376241
+Author: Melkha <cymel2121@gmail.com>
+Date:   2026-12-17 14:13:21 +0800
+
+    Update educator dashboard layout XML and add comments
+
+ .../res/layout/activity_educator_dashboard.xml     | 24 ++++++++++++++--------
+ 1 file changed, 16 insertions(+), 8 deletions(-)
+
+commit dca442155c339df5c76687196d2a3adf4bd3fb2a
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-17 01:57:21 +0800
+
+    add dashboard
+
+ .idea/misc.xml                                     |   2 +-
+ app/src/main/java/com/example/jaga/MainActivity.kt | 177 ++++++++++++++-------
+ 2 files changed, 121 insertions(+), 58 deletions(-)
+
+commit 13807e05f920b6e6a00b915b0cf4181742fdf772
+Merge: 7d41ac1 15923c6 207af86
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-16 23:13:46 +0800
+
+    WIP on member-2: 7d41ac1 Update EducatorDashboard.xml
+
+commit 15923c6720ad996a0661787d24eadcb5dfb2b6fd
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-16 23:13:46 +0800
+
+    index on member-2: 7d41ac1 Update EducatorDashboard.xml
+
+commit 207af86230b1a16cbb84ac9c7351be74a5e7bc55
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-16 23:13:46 +0800
+
+    untracked files on member-2: 7d41ac1 Update EducatorDashboard.xml
+
+commit beedff24ad9de7dee0bf634c88a9b788883d67ad
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 21:53:03 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 23 +++++++++++++++++-----
+ 1 file changed, 18 insertions(+), 5 deletions(-)
+
+commit 3a8875cf12764cfa2df8bbb79851e1eba8f684e7
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 21:32:59 +0800
+
+    add dashboard
+
+ .kotlin/errors/errors-1797396803902.log | 31 +++++++++++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+commit 93fbe9ea8909615b8a0c7fce695500f889095a9c
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 21:32:49 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 72 ++++++++++++++++------
+ 1 file changed, 52 insertions(+), 20 deletions(-)
+
+commit b453f0b8efcd081d29d0b86f72e3f1aaa6d42144
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 18:23:50 +0800
+
+    add code to save the email in Firebase
+
+ .../main/java/com/example/jaga/RegisterActivity.kt | 22 ++++++++++++++--------
+ 1 file changed, 14 insertions(+), 8 deletions(-)
+
+commit 727be629abf940360f2e1a01e892e63f384e3610
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 16:48:34 +0800
+
+    ada code yang duplicate so sya dh solve kan
+
+ .idea/compiler.xml                                 |   2 +-
+ app/src/main/java/com/example/jaga/MainActivity.kt |  10 +-
+ .../res/layout/activity_educator_dashboard.xml     | 296 +--------------------
+ 3 files changed, 11 insertions(+), 297 deletions(-)
+
+commit a5fbdea1abcc2435c891fbcc3b91042b583a656b
+Merge: 85c1903 888f2dc
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 16:21:46 +0800
+
+    Resolve MainActivity merge conflict
+
+commit 888f2dc782b439a0428240b0bbe84052128ccc13
+Merge: 457f87c c1c065d
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 16:00:13 +0800
+
+    Merge pull request #6 from farahin84/member-2
+    
+    Merge pull request #4 from farahin84/main
+
+commit c1c065d6067d103913118e71fc7656618469834e
+Merge: 7d41ac1 457f87c
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 15:57:46 +0800
+
+    Merge pull request #4 from farahin84/main
+    
+    Merge
+
+commit 457f87ce654f2f7cba0fe23c9d72de308a49b51e
+Merge: 5004241 7d41ac1
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 15:50:35 +0800
+
+    Merge branch 'member-2' into main
+
+commit 5004241d3d26cd477d729ecfc13fde59764a5fbf
+Author: Melkha <cymel2121@gmail.com>
+Date:   2026-12-16 13:14:25 +0800
+
+    Refactor educator dashboard layout with CoordinatorLayout
+
+ .../res/layout/activity_educator_dashboard.xml     | 380 ++++++++++++++-------
+ 1 file changed, 260 insertions(+), 120 deletions(-)
+
+commit 7d41ac1cae2d64e39432163f40c9460196993f2c
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-16 13:09:48 +0800
+
+    Update EducatorDashboard.xml
+
+ .idea/misc.xml                                     |   2 +-
+ .../res/layout/activity_educator_dashboard.xml     | 380 ++++++++++++++-------
+ gradle/gradle-daemon-jvm.properties                |  23 +-
+ 3 files changed, 273 insertions(+), 132 deletions(-)
+
+commit 21a4bcc5e32ba6a9e33fdc1bf94794271ff87e5b
+Merge: e7d4030 0146bf9
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 12:52:35 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit e7d4030ce3d8b0e1ed2adf309b3fc97eb1e9e2ac
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 12:52:18 +0800
+
+    add dashboard
+
+ app/build.gradle.kts                               |   1 +
+ app/src/main/java/com/example/jaga/MainActivity.kt | 103 +++++++++++----------
+ 2 files changed, 56 insertions(+), 48 deletions(-)
+
+commit 0146bf93bd03a6e707c21fda6d086f18c4b5cf05
+Author: Melkha <cymel2121@gmail.com>
+Date:   2026-12-16 12:49:16 +0800
+
+    Add Missing activity_educator_dashboard
+
+ .../res/layout/activity_educator_dashboard.xml     | 154 +++++++++++++++++++++
+ 1 file changed, 154 insertions(+)
+
+commit 5d80b540e0a0db855d422f4b83aeebd4bd6d1aef
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 12:47:34 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 89cc3dfd303acdc06cb09f59247c16738ec797d1
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 12:44:08 +0800
+
+    add dashboard
+
+ .../com/example/jaga/EducatorDashboardActivity.kt  |   7 -
+ .../res/layout/activity_educator_dashboard.xml     | 154 ---------------------
+ 2 files changed, 161 deletions(-)
+
+commit fb1630b773c0007a129c03f1c5e0773fdf5a16a7
+Merge: dba96ce 7aabfae
+Author: Melkha <cymel2121@gmail.com>
+Date:   2026-12-16 12:31:21 +0800
+
+    Merge pull request #5 from farahin84/member-2
+    
+    Edit Educator Dashboard source
+
+commit 7aabfae2bd8c0c2ad94e1ba7c7bdfdae31b464bb
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-16 10:52:17 +0800
+
+    Edit Educator Dashboard source
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 232 +++++++++++++++++++++
+ .../main/java/com/example/jaga/RegisterActivity.kt |   2 +-
+ .../main/java/com/example/jaga/ReportManagement.kt | 113 ++++++++++
+ .../res/layout/activity_educator_dashboard.xml     | 154 ++++++++++++++
+ .../main/res/layout/dialog_add_announcement.xml    |  26 +++
+ app/src/main/res/layout/item_bullying_report.xml   |  68 ++++++
+ 6 files changed, 594 insertions(+), 1 deletion(-)
+
+commit 85c19032efd7cf1fbe1dde274ba76b722a0fb037
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 10:17:44 +0800
+
+    add compose ui unit dp
+
+ app/src/main/java/com/example/jaga/MainActivity.kt | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit dba96ce795cc05d3b5e68911a9fed74fd5dfd56e
+Merge: d025aae 8f91896
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 01:06:48 +0800
+
+    Merge remote-tracking branch 'origin/main'
+
+commit d025aae1420682885da44b7e85cc400563043d34
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 01:06:00 +0800
+
+    add dashboard
+
+ .idea/.name | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 45b0fa24c2dd7bb7e565737dde10fc0f4b7647bb
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-16 01:05:33 +0800
+
+    add dashboard
+
+ app/build.gradle.kts                                               | 2 +-
+ app/src/main/java/com/example/jaga/EducatorDashboardActivity.kt    | 7 +++++++
+ .../java/com/example/jaga/ui/theme/EducatorDashboardActivity.kt    | 2 --
+ app/src/main/res/drawable/{loginbk.xml => loginbkg.xml}            | 0
+ app/src/main/res/values/colors.xml                                 | 1 +
+ app/src/main/res/values/themes.xml                                 | 2 +-
+ 6 files changed, 10 insertions(+), 4 deletions(-)
+
+commit 8f918960bc6bf973254d2ec357afd6ca2003cc6d
+Merge: 362499c 60fb921
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 00:45:10 +0800
+
+    Merge pull request #3 from farahin84/updated-member-3-part
+    
+    Updated member 3 part
+
+commit 362499cbeca3af3cea84284ce3945047b38635cf
+Merge: 2d7046b 330924f
+Author: Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-16 00:44:18 +0800
+
+    Merge pull request #2 from farahin84/member-4
+    
+    Add Support Centre screen
+
+commit a32aac0681e93798467d944be488623bf678c9ce
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-15 14:19:18 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/RegisterActivity.kt                  | 2 +-
+ .../main/java/com/example/jaga/ui/theme/EducatorDashboardActivity.kt    | 2 ++
+ 2 files changed, 3 insertions(+), 1 deletion(-)
+
+commit 60fb9210eb659a3ebd87aabb0530d14080abd7c5
+Author: cteunoia-67 <kwonahreu@gmail.com>
+Date:   2026-12-13 00:03:25 +0800
+
+    Updated member 3 part
+
+ .../java/com/example/jaga/AwarenessActivity.java   |  19 ++
+ .../main/java/com/example/jaga/AwarenessArticle.kt |  31 +++
+ .../java/com/example/jaga/AwarenessRepository.java |  71 ++++++
+ app/src/main/java/com/example/jaga/AwarenessUi.kt  | 258 +++++++++++++++++++++
+ 4 files changed, 379 insertions(+)
+
+commit 330924fa836485dd4a16deda02410aeb4fcf85a8
+Author: mayarhelmi16 <moneybunny294@gmail.com>
+Date:   2026-12-12 23:44:31 +0800
+
+    Add Support Centre screen
+
+ .../main/java/com/example/jaga/EmergencyContact.kt |   8 +
+ app/src/main/java/com/example/jaga/MainActivity.kt |  52 ++++--
+ .../java/com/example/jaga/SupportCentreActivity.kt | 189 +++++++++++++++++++++
+ 3 files changed, 239 insertions(+), 10 deletions(-)
+
+commit 2d7046b73fbd169c12a48e29563a98c733310f46
+Merge: c6642ba 95c6bde
+Author: Melkha <cymel2121@gmail.com>
+Date:   2026-12-11 22:00:27 +0800
+
+    Merge pull request #1 from member-2
+    
+    Add educator dashboard, report management, and XML layouts
+
+commit 95c6bde8b82de3cc96c40addf31ad927f52793cb
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-11 21:13:01 +0800
+
+    Add educator dashboard, report management, and XML layouts
+
+ app/src/main/java/com/example/EducatorDashboardActivity.kt | 0
+ app/src/main/java/com/example/jaga/ReportManagement.kt     | 0
+ app/src/main/res/layout/activity_educator_dashboard.xml    | 0
+ app/src/main/res/layout/dialog_add_announcement.xml        | 0
+ app/src/main/res/layout/item_bullying_report.xml           | 0
+ 5 files changed, 0 insertions(+), 0 deletions(-)
+
+commit c6642ba3e68033429d4d862aece46d676bba114f
+Author: Hanis Syazani <hanisyazani05@gmail.com>
+Date:   2026-12-11 18:02:40 +0800
+
+    Add login, register and user screens
+
+ .idea/markdown.xml                                 |   8 ++
+ app/build.gradle.kts                               |  11 +-
+ app/src/main/AndroidManifest.xml                   |  33 +++---
+ .../main/java/com/example/jaga/LoginActivity.kt    |  84 +++++++++++++++
+ app/src/main/java/com/example/jaga/MainActivity.kt |  55 +++++-----
+ .../main/java/com/example/jaga/RegisterActivity.kt |  95 +++++++++++++++++
+ app/src/main/java/com/example/jaga/UserActivity.kt |  36 +++++++
+ app/src/main/res/drawable/custom_edittext.xml      |   7 ++
+ app/src/main/res/drawable/ic_baseline_email_24.xml |   7 ++
+ app/src/main/res/drawable/ic_baseline_lock_24.xml  |   7 ++
+ .../main/res/drawable/ic_baseline_person_24.xml    |   7 ++
+ app/src/main/res/drawable/loginbk.xml              |   8 ++
+ app/src/main/res/layout/activity_login.xml         |  85 +++++++++++++++
+ app/src/main/res/layout/activity_register.xml      | 118 +++++++++++++++++++++
+ app/src/main/res/layout/activity_user.xml          |  74 +++++++++++++
+ app/src/main/res/mipmap-anydpi/ic_launcher.xml     |   6 ++
+ .../main/res/mipmap-anydpi/ic_launcher_round.xml   |   6 ++
+ gradle/libs.versions.toml                          |   6 +-
+ gradle/wrapper/gradle-wrapper.properties           |   2 +-
+ settings.gradle.kts                                |   1 +
+ 20 files changed, 606 insertions(+), 50 deletions(-)
+
+commit 92d28ad6902a7d0f9e9e71046efc467527922fcb
+Merge: 959ba27 c739f97
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-11 01:20:34 +0800
+
+    Merge branch 'main' of https://github.com/farahin84/JAGA
+
+commit 959ba274d6e9d1b78bc67495e6db77dbd67f8f35
+Author: Sharifah Nur Farahin <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-11 01:04:45 +0800
+
+    Initial JAGA project upload
+
+ .gitignore                                         |  15 ++
+ .idea/.gitignore                                   |   3 +
+ .idea/AndroidProjectSystem.xml                     |   6 +
+ .idea/appInsightsSettings.xml                      |  26 +++
+ .idea/compiler.xml                                 |   6 +
+ .idea/deploymentTargetSelector.xml                 |  11 +
+ .idea/deviceManager.xml                            |  13 ++
+ .idea/gradle.xml                                   |  18 ++
+ .idea/inspectionProfiles/Project_Default.xml       |  61 +++++
+ .idea/misc.xml                                     |  10 +
+ .idea/runConfigurations.xml                        |  17 ++
+ .idea/vcs.xml                                      |   6 +
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  60 +++++
+ app/google-services.json                           |  29 +++
+ .../com/example/jaga/ExampleInstrumentedTest.kt    |  24 ++
+ app/src/main/AndroidManifest.xml                   |  35 +++
+ .../main/java/com/example/jaga/BullyingReport.kt   |  13 ++
+ .../com/example/jaga/BullyingReportRepository.kt   |  76 +++++++
+ app/src/main/java/com/example/jaga/MainActivity.kt |  46 ++++
+ .../com/example/jaga/ReportSubmissionScreen.kt     | 212 +++++++++++++++++
+ .../main/java/com/example/jaga/ui/theme/Color.kt   |  11 +
+ .../main/java/com/example/jaga/ui/theme/Theme.kt   |  58 +++++
+ .../main/java/com/example/jaga/ui/theme/Type.kt    |  34 +++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values/colors.xml                 |  10 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   5 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../test/java/com/example/jaga/ExampleUnitTest.kt  |  17 ++
+ build.gradle.kts                                   |   6 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  31 +++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ settings.gradle.kts                                |  26 +++
+ 54 files changed, 1530 insertions(+)
+
+commit c739f97d974158092b803cee0edc74773f9ea597
+Author: farahin84 <sharifahnurfarahin02@gmail.com>
+Date:   2026-12-11 00:13:47 +0800
+
+    Initial commit
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+  </script>
+
+  <script>
+    const rawText = document.getElementById("rawGitLog").textContent.trim();
+    const blocks = rawText.split(/\n(?=commit [0-9a-f]{40}\b)/);
+
+    const authorSelect = document.getElementById("authorFilter");
+    const searchInput = document.getElementById("searchInput");
+    const logOutput = document.getElementById("logOutput");
+    const summaryMeta = document.getElementById("summaryMeta");
+
+    const authors = new Set();
+    blocks.forEach((b) => {
+      const m = b.match(/^Author:\s+([^<\n]+)/m);
+      if (m) authors.add(m[1].trim());
+    });
+    [...authors].sort().forEach((name) => {
+      const opt = document.createElement("option");
+      opt.value = name.toLowerCase();
+      opt.textContent = name;
+      authorSelect.appendChild(opt);
+    });
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const author = authorSelect.value;
+      const filtered = blocks.filter((b) => {
+        const lower = b.toLowerCase();
+        const matchesAuthor = !author || lower.includes("author: " + author);
+        const matchesQuery = !q || lower.includes(q);
+        return matchesAuthor && matchesQuery;
+      });
+      logOutput.textContent = filtered.join("\n\n");
+      summaryMeta.textContent = `Showing ${filtered.length} of ${blocks.length} commits • Dec 11 – Dec 24, 2026`;
+    }
+
+    searchInput.addEventListener("input", render);
+    authorSelect.addEventListener("change", render);
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(logOutput.textContent);
+        const btn = document.getElementById("copyBtn");
+        const prev = btn.textContent;
+        btn.textContent = "Copied";
+        setTimeout(() => { btn.textContent = prev; }, 1500);
+      } catch (_) {}
+    });
+
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      const blob = new Blob([rawText + "\n"], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "git_history_full.txt";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    render();
+  </script>
+</body>
+</html>
+```[cite: 5]
+
+### Quick publish steps
+1. Put `jaga-git-history.html` in your public GitHub Pages repo (e.g., `mol-sar.github.io` or your `Portfolio` docs folder) and commit/push.
+2. Link it below your Word table using `Ctrl + K` (e.g. `[https://mol-sar.github.io/jaga-git-history.html](https://mol-sar.github.io/jaga-git-history.html)` or `[https://mol-sar.github.io/Portfolio/jaga-git-history.html](https://mol-sar.github.io/Portfolio/jaga-git-history.html)`).
