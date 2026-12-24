@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JAGA — Full Git Commit History</title>
+  <style>
+    :root {
+      --bg: #f6f4fa;
+      --card: #ffffff;
+      --text: #1c1926;
+      --muted: #5c5470;
+      --accent: #7e57c2;
+      --border: #e2dcf0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #13111a;
+        --card: #1c1928;
+        --text: #efeaf8;
+        --muted: #a79ec0;
+        --accent: #b39ddb;
+        --border: #2e2940;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+    }
+    .wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 1.3rem;
+      margin: 0 0 4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    input, select, button, a.btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+    input {
+      flex: 1 1 240px;
+      min-width: 180px;
+    }
+    button, a.btn {
+      cursor: pointer;
+    }
+    button:hover, a.btn:hover, input:focus, select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    pre {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+      line-height: 1.5;
+      white-space: pre;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>JAGA — Full Git Commit History</h1>
+        <div class="meta" id="summaryMeta">Dec 11 – Dec 24, 2026 • Appendix Log</div>
+      </div>
+      <div class="controls" style="margin:0;">
+        <button id="copyBtn" type="button">Copy Log</button>
+        <button id="downloadBtn" type="button">Download .txt</button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Filter by hash, file, or commit message..." />
+      <select id="authorFilter">
+        <option value="">All authors</option>
+      </select>
+    </div>
+
+    <pre id="logOutput"></pre>
+  </div>
+
+  <script id="rawGitLog" type="text/plain">
+commit 66b7ad7a80d0931398f45c8bd92e7c75f1d15dcb
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 04:02:08 +0800
+
+    Update EducatorDashboardActivity.kt and ReportManagement.kt to add new features and fix bugs.
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 154 +++++++++++++--------
+ .../main/java/com/example/jaga/ReportManagement.kt |  53 +++++++
+ 2 files changed, 151 insertions(+), 56 deletions(-)
+
+commit 4e011669280b595e9a4084278d56082d392990bb
+Merge: 5b4ce40 d468ce0
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 03:43:12 +0800
+
+    Merge branch 'main' of https://github.com/farahin84/JAGA
+
+commit 5b4ce40b5d129c768bc80e10cb860a4bf96e7b85
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 01:11:39 +0800
+
+    add dashboard
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 36 ++++++++++++++++++++++
+ 1 file changed, 36 insertions(+)
+
+commit ec58097662cf75fb183ee188a3973b20061ae26c
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 03:41:36 +0800
+
+    Original file contents:
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 30 ++++++++--------
+ .../main/java/com/example/jaga/BullyingReport.kt   | 10 ++++--
+ .../main/java/com/example/jaga/ReportManagement.kt | 42 +++++++++++-----------
+ 3 files changed, 43 insertions(+), 39 deletions(-)
+
+commit d468ce0772544bc7e250ffc13ec596073bd2e280
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 03:01:28 +0800
+
+    add dashboard
+
+ app/src/main/java/com/example/jaga/BullyingReport.kt | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit cf653cb5811ae8165504482500b43d717cf7fd34
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 03:00:36 +0800
+
+    add dashboard
+
+ app/src/main/ic_launcher-playstore.png                 | Bin 0 -> 349271 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_foreground.webp   | Bin 0 -> 12774 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_foreground.webp   | Bin 0 -> 5704 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_foreground.webp  | Bin 0 -> 22688 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_foreground.webp | Bin 0 -> 50890 bytes
+ .../res/mipmap-xxxhdpi/ic_launcher_foreground.webp     | Bin 0 -> 92492 bytes
+ app/src/main/res/values/ic_launcher_background.xml     |   4 ++++
+ 7 files changed, 4 insertions(+)
+
+commit 58fddf33c2b77ed91b0bb7fcc62029efc052c3b9
+Author: rosyazani <hanisyazani05@gmail.com>
+Date:   2026-12-24 03:00:24 +0800
+
+    add dashboard
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 209 +++++++++------------
+ .../main/java/com/example/jaga/BullyingReport.kt   |   2 +-
+ 2 files changed, 91 insertions(+), 120 deletions(-)
+
+commit 33a646f0e8313d8317d454a959ae13e998984035
+Author: mol-sar <cymel2121@gmail.com>
+Date:   2026-12-24 02:18:33 +0800
+
+    Upodate Educator function
+
+ .../java/com/example/EducatorDashboardActivity.kt  | 59 +++++++++++++++-------
+ .../main/java/com/example/jaga/BullyingReport.kt   |  9 ++--
+ .../main/java/com/example/jaga/ReportManagement.kt | 35 +++++++------
+ 3 files changed, 64 insertions(+), 39
